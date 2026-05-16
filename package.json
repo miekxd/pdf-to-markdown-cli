@@ -1,0 +1,21 @@
+{
+  "name": "pdf-to-markdown-cli",
+  "version": "1.0.0",
+  "description": "Convert PDF files to Markdown via Node.js — bold/italic, headings, lists preserved",
+  "main": "index.js",
+  "bin": {
+    "pdf2md": "./cli.js"
+  },
+  "scripts": {
+    "test": "node cli.js --help"
+  },
+  "keywords": ["pdf", "markdown", "converter", "cli", "pdfjs"],
+  "author": "miekxd",
+  "license": "MIT",
+  "dependencies": {
+    "pdfjs-dist": "^2.8.335"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
